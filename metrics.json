@@ -1,0 +1,259 @@
+{
+  "regression": {
+    "model": "LinearRegression",
+    "mse": 4908290571.346432,
+    "rmse": 70059.19333925014,
+    "r2": 0.6254382675296266,
+    "r2_train": 0.6496648627123224,
+    "cv_r2_mean": 0.6476757451183028,
+    "cv_r2_std": 0.013200064780817488,
+    "cv_rmse_mean": 68604.16295529754,
+    "cv_rmse_std": 1324.9472102500533,
+    "n_train": 16512,
+    "n_test": 4128,
+    "mean_target": 206855.81690891474,
+    "lat_lon_corr": -0.9246644339150408,
+    "coefficients": {
+      "latitude": -54415.69614449844,
+      "longitude": -53826.64801649391,
+      "population": -43403.43242731903,
+      "ocean_proximity_INLAND": -18506.09522508627,
+      "total_rooms": -13094.25116219479,
+      "ocean_proximity_NEAR BAY": -1621.7050178644695,
+      "ocean_proximity_NEAR OCEAN": 1139.9055918672439,
+      "ocean_proximity_ISLAND": 2118.4375715424303,
+      "housing_median_age": 13889.866188563072,
+      "households": 18382.196323733468,
+      "total_bedrooms": 43068.181841870486,
+      "median_income": 75167.77476624788
+    }
+  },
+  "classification": {
+    "selected": "Decision Tree",
+    "logistic_regression": {
+      "model": "Logistic Regression",
+      "accuracy": 0.8330910852713178,
+      "precision": 0.8360493827160493,
+      "recall": 0.8258536585365853,
+      "f1": 0.830920245398773,
+      "tn": 1746,
+      "fp": 332,
+      "fn": 357,
+      "tp": 1693,
+      "cv_accuracy": 0.840217169458303,
+      "cv_accuracy_std": 0.0050814677356476315,
+      "cv_precision": 0.8367263949862687,
+      "cv_precision_std": 0.006940037907961534,
+      "cv_recall": 0.8454854811988137,
+      "cv_recall_std": 0.007212982017867098
+    },
+    "decision_tree": {
+      "model": "Decision Tree",
+      "accuracy": 0.8551356589147286,
+      "precision": 0.863,
+      "recall": 0.8419512195121951,
+      "f1": 0.8523456790123457,
+      "tn": 1804,
+      "fp": 274,
+      "fn": 324,
+      "tp": 1726,
+      "cv_accuracy": 0.8669654730243885,
+      "cv_accuracy_std": 0.004534295019387804,
+      "cv_precision": 0.8731006062809755,
+      "cv_precision_std": 0.009017955007656427,
+      "cv_recall": 0.858931241808594,
+      "cv_recall_std": 0.009028065537355846,
+      "best_params": {
+        "max_depth": 12,
+        "min_samples_leaf": 10
+      }
+    },
+    "n_train": 16512,
+    "n_test": 4128,
+    "n_pos_test": 2050,
+    "ci": {
+      "acc": [
+        0.84375,
+        0.8657945736434108
+      ],
+      "rec": [
+        0.8262136489811537,
+        0.8573550907327503
+      ]
+    },
+    "value_threshold": 179850.0,
+    "pos_rate_train": 0.5,
+    "paired_diff_mean": -0.02674830356608553,
+    "paired_diff_std": 0.005956157953524126,
+    "lr_better_pct": 0.0,
+    "n_folds": 15,
+    "coefficients": {
+      "latitude": -2.4857557268227013,
+      "longitude": -2.481151889899686,
+      "population": -1.62966092314033,
+      "ocean_proximity_INLAND": -0.6175718986885549,
+      "total_rooms": -0.44728119958902685,
+      "ocean_proximity_NEAR BAY": -0.22318128714023847,
+      "ocean_proximity_NEAR OCEAN": -0.14972273294503616,
+      "ocean_proximity_ISLAND": 0.13483814146681533,
+      "housing_median_age": 0.3175912829653927,
+      "total_bedrooms": 0.9916738696097315,
+      "households": 1.2235980729480174,
+      "median_income": 2.3562762838106686
+    },
+    "class_corr": {
+      "latitude": -0.13943552230879938,
+      "longitude": -0.04480165949740033,
+      "population": 8.588165274639468e-05,
+      "total_bedrooms": 0.06597419874220393,
+      "housing_median_age": 0.06948317251205513,
+      "households": 0.08532564067127765,
+      "total_rooms": 0.1276955038770478,
+      "median_income": 0.522283066291507
+    },
+    "ocean_rate": {
+      "INLAND": 0.14532132498855135,
+      "NEAR OCEAN": 0.6455981941309256,
+      "<1H OCEAN": 0.6638572679509632,
+      "NEAR BAY": 0.6847161572052402,
+      "ISLAND": 1.0
+    },
+    "threshold_tuned": {
+      "threshold": 0.39000000000000007,
+      "base_model": "Decision Tree",
+      "model": "Decision Tree @ threshold 0.39",
+      "accuracy": 0.8590116279069767,
+      "precision": 0.8357731015553522,
+      "recall": 0.891219512195122,
+      "f1": 0.8626062322946175,
+      "tn": 1719,
+      "fp": 359,
+      "fn": 223,
+      "tp": 1827
+    }
+  },
+  "clustering": {
+    "k": 4,
+    "silhouette": 0.2649759610391918,
+    "inertia": [
+      165120.00000000114,
+      123255.58704599891,
+      98934.67984925403,
+      81444.19246635586,
+      72262.25341546859,
+      66095.52353826807,
+      60894.66286442917,
+      56544.541154410734,
+      53251.70049928494,
+      50237.21083052353
+    ],
+    "silhouette_by_k": {
+      "2": 0.22112052725784906,
+      "3": 0.26405267914264013,
+      "4": 0.2698249080151802,
+      "5": 0.25005298633090584,
+      "6": 0.2526574014902396,
+      "7": 0.217874082541485,
+      "8": 0.21708204201268747,
+      "9": 0.21685476265835177,
+      "10": 0.2051058180605905
+    },
+    "inertia_drop_pct": {
+      "2": 25.353932263809316,
+      "3": 19.7320931080133,
+      "4": 17.67882345154225,
+      "5": 11.27390274595734,
+      "6": 8.53381895212315,
+      "7": 7.868703348461562,
+      "8": 7.143683051014153,
+      "9": 5.823445708284676,
+      "10": 5.660832687966251
+    },
+    "ari": [
+      0.9967300897518053,
+      0.9980267845475949,
+      0.9918666145148491,
+      0.9965351570284007
+    ],
+    "profile": [
+      {
+        "cluster": 0,
+        "n": 1320,
+        "income": 3.61,
+        "age": 30.66,
+        "rooms": 471.35,
+        "population": 280.68,
+        "house_value": 186299.3,
+        "lat": 36.32,
+        "lon": -120.04
+      },
+      {
+        "cluster": 1,
+        "n": 4699,
+        "income": 4.13,
+        "age": 19.1,
+        "rooms": 5179.21,
+        "population": 2733.92,
+        "house_value": 216718.79,
+        "lat": 34.82,
+        "lon": -118.8
+      },
+      {
+        "cluster": 2,
+        "n": 7857,
+        "income": 3.84,
+        "age": 32.27,
+        "rooms": 1831.61,
+        "population": 1098.48,
+        "house_value": 211369.61,
+        "lat": 33.95,
+        "lon": -118.04
+      },
+      {
+        "cluster": 3,
+        "n": 6764,
+        "income": 3.77,
+        "age": 30.66,
+        "rooms": 2225.29,
+        "population": 1119.74,
+        "house_value": 198772.38,
+        "lat": 38.02,
+        "lon": -121.79
+      }
+    ],
+    "ocean": [
+      {
+        "cluster": 0,
+        "<1H OCEAN": 0.28,
+        "INLAND": 0.48,
+        "ISLAND": 0.0,
+        "NEAR BAY": 0.12,
+        "NEAR OCEAN": 0.11
+      },
+      {
+        "cluster": 1,
+        "<1H OCEAN": 0.52,
+        "INLAND": 0.31,
+        "ISLAND": 0.0,
+        "NEAR BAY": 0.04,
+        "NEAR OCEAN": 0.13
+      },
+      {
+        "cluster": 2,
+        "<1H OCEAN": 0.65,
+        "INLAND": 0.2,
+        "ISLAND": 0.0,
+        "NEAR BAY": 0.0,
+        "NEAR OCEAN": 0.16
+      },
+      {
+        "cluster": 3,
+        "<1H OCEAN": 0.18,
+        "INLAND": 0.43,
+        "ISLAND": 0.0,
+        "NEAR BAY": 0.29,
+        "NEAR OCEAN": 0.1
+      }
+    ]
+  }
+}
